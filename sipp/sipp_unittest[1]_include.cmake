@@ -1,0 +1,5 @@
+if(EXISTS "/home/alumno/3smi-uo297133/sipp/sipp_unittest[1]_tests.cmake")
+  include("/home/alumno/3smi-uo297133/sipp/sipp_unittest[1]_tests.cmake")
+else()
+  add_test(sipp_unittest_NOT_BUILT sipp_unittest_NOT_BUILT)
+endif()

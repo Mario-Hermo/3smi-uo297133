@@ -1,0 +1,23 @@
+version: '3.3'
+services:
+  wowza:
+    image: wowzamedia/wowza-streaming-engine-linux:4.8.17
+    entrypoint: /sbin/entrypoint.sh
+    environment:
+      - WSE_MGR_USER=admin
+      - WSE_MGR_PASS=admin
+      - WSE_IP_PARAM=
+      - WSE_LIC=
+    container_name: wowza
+    hostname: wowza
+    volumes:
+      - ./volumes/content:/usr/local/WowzaStreamingEngine/content
+      - ./volumes/applications:/usr/local/WowzaStreamingEngine/applications
+      - ./volumes/conf:/usr/local/WowzaStreamingEngine/conf
+    ports:
+      - 1935:1935
+      - 8086:8086
+      - 8087:8087
+      - 8088:8088
+      # These ports are used for live streaming
+      - 5004-5008:5004-5008/udp

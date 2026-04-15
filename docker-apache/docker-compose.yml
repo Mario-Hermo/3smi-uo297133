@@ -1,0 +1,13 @@
+version: '3.3'
+services:
+  apache:
+    image: httpd  # imagen correspondiente a Apache en la biblioteca pública de Docker
+    container_name: apache
+    hostname: apache
+    restart: always  # el contenedor arrancará cada vez que se reinicie el sistema anfitrión
+    volumes:
+      # se monta en un directorio del sistema anfitrión el directorio de contenidos del servidor web
+      - ./htdocs:/usr/local/apache2/htdocs
+    ports:
+      # redirección a un puerto del sistema anfitrión (izquierda) del puerto de escucha del contenedor (derecha)
+      - 80:80

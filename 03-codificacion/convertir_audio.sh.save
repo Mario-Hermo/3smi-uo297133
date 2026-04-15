@@ -1,0 +1,7 @@
+#!/bin/bash
+
+read -p "Introduce un audio:" 1
+ffmpeg -i "1" -benchmark "audio_convertido".mp3
+ffmpeg -i "1" -benchmark "audio_convertido".aacffmpeg -i "1" -benchmark "audio_convertido".aac
+
+

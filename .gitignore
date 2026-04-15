@@ -1,0 +1,16 @@
+# Volúmenes y datos generados por docker
+docker-izpbx/data/db/
+docker-izpbx/data/izpbx/var/
+docker-izpbx/data/izpbx/root/
+docker-apache/docker-izpbx/data/db/
+docker-apache/docker-izpbx/data/izpbx/var/
+docker-apache/docker-izpbx/data/izpbx/root/
+
+# Logs y capturas generadas
+*.log
+*.pcap
+
+# Archivos temporales de editor/sistema
+*~
+*.swp
+.DS_Store
